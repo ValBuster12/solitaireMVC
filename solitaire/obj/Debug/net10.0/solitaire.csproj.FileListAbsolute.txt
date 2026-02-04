@@ -1,0 +1,14 @@
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.AssemblyInfoInputs.cache
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.AssemblyInfo.cs
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.csproj.CoreCompileInputs.cache
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\bin\Debug\net10.0\solitaire.exe
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\bin\Debug\net10.0\solitaire.deps.json
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\bin\Debug\net10.0\solitaire.runtimeconfig.json
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\bin\Debug\net10.0\solitaire.dll
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\bin\Debug\net10.0\solitaire.pdb
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.dll
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\refint\solitaire.dll
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.pdb
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\solitaire.genruntimeconfig.cache
+C:\Users\valen\Documents\travail\cesi\génis logiciel\solitaire\solitaire\obj\Debug\net10.0\ref\solitaire.dll
